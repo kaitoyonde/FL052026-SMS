@@ -1,0 +1,6 @@
+{
+  "name": "Sumber Makmur Selaras Website",
+  "description": "Company Profile and Interactive Product Catalog for Sumber Makmur Selaras (SMS) F&B ingredients supplier, built strictly following the 2026 brand guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

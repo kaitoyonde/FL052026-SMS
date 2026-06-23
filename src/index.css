@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sms-red: #F93822;
+  --color-sms-green: #008C45;
+  --color-sms-yellow: #FDCC0D;
+  --color-sms-blue: #003AE7;
+  --color-sms-white: #FEFEFE;
+  --color-sms-charcoal: #111111;
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-brush: 'Caveat Brush', 'Marker Felt', 'Kalam', cursive;
+}
+
+:root {
+  --sms-bright-red: #F93822;      /* Primary Brand / Call to Actions */
+  --sms-italy-green: #008C45;     /* Accent / Coffee Category Badges */
+  --sms-metalic-yellow: #FDCC0D;  /* Pricing Outlines / Promo Tags */
+  --sms-sapphire-blue: #003AE7;   /* Alternative Accent Pattern Blocks */
+  --sms-brilliance-white: #FEFEFE;/* Main Canvas Background */
+  --sms-dark-charcoal: #111111;   /* Primary Typography for High Contrast */
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--sms-dark-charcoal);
+  background-color: var(--sms-brilliance-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Secondary cursive pricing font */
+.font-mercato {
+  font-family: 'Caveat Brush', 'Marker Felt', 'Kalam', cursive;
+}
+
+/* Custom global utilities to ensure alignment with brand identity */
+h1, h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--sms-bright-red);
+}
+
+h3, h4 {
+  font-size: clamp(20px, 3vw, 24px);
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--sms-dark-charcoal);
+}
+
+/* Custom scrollbars matching the brand colors */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--sms-bright-red);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c7291a;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideOpen {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-open {
+  animation: slideOpen 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
